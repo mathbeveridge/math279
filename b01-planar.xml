@@ -317,13 +317,16 @@ Start with a plane drawing of <m>G</m>. Pick any edge <m>e</m> that is in a cycl
  What can you say about the number of cycles in the graph <m>H=G-e</m>?
 
 
-			</p><p>
+			</p>
+			<!--solution>
+			<p>
 We have removed an edge that was part of one or more cycles. So the number of cycles in <m>H=G-e</m> is strictly smaller than <m>k</m>.
 
 
 
 
 					</p>
+</solution-->					
 				</li>
 				<li>
 					<p>

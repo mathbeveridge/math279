@@ -237,36 +237,64 @@
 <article class="exercise exercise-like" id="exercise-126"><h6 class="heading">
 <span class="codenumber">1<span class="period">.</span></span><span class="space"> </span><span class="title">Eulerian Examples and Non-Examples.</span>
 </h6>
-<p id="p-837">Which if these graph have  an Eulerian circuit? An Eulerian trail? <div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;"><img src="images/fig-img-eulerian0.svg" role="img" class="contained"></div> </p></article><article class="exercise exercise-like" id="exercise-127"><h6 class="heading">
+<p id="p-837">Which of these graph have  an Eulerian circuit? An Eulerian trail? <div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;"><img src="images/fig-img-eulerian0.svg" role="img" class="contained"></div> <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-243" id="solution-243"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-243"><div class="solution solution-like"><ol id="p-838" class="lower-alpha">
+<li id="li-400"><p id="p-839">Neither</p></li>
+<li id="li-401"><p id="p-840">Eulerian Trail</p></li>
+<li id="li-402"><p id="p-841">Eulerian Circuit</p></li>
+<li id="li-403"><p id="p-842">Eulerian Trail</p></li>
+<li id="li-404"><p id="p-843">Eulerian Circuit</p></li>
+<li id="li-405"><p id="p-844">Neither</p></li>
+</ol></div></div></p></article><article class="exercise exercise-like" id="exercise-127"><h6 class="heading">
 <span class="codenumber">2<span class="period">.</span></span><span class="space"> </span><span class="title">DIY Eulerian Properties.</span>
 </h6>
-<p id="p-838">Given what you have learned in the previous question, can you draw another graph that has an Eulerian circuit? An Eulerian trail? That has neither an Eulerian circuit or an Eulerian trail? (Hint: pay attention to the parity (even or odd) of all the vertex degrees!) </p></article><article class="exercise exercise-like" id="exercise-128"><h6 class="heading">
+<p id="p-845">Given what you have learned in the previous question, can you draw another graph that has an Eulerian circuit? An Eulerian trail? That has neither an Eulerian circuit or an Eulerian trail? (Hint: pay attention to the parity (even or odd) of all the vertex degrees!) <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-244" id="solution-244"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-244"><div class="solution solution-like">
+<p id="p-846">Here are the conclusions that we seems to draw from these examples:</p>
+<ul class="disc">
+<li id="li-406"><p id="p-847">\(G\) has an Eulerian Cycle \(\longleftrightarrow\) all vertices have even degree</p></li>
+<li id="li-407"><p id="p-848">\(G\) has an Eulerian Trail \(\longleftrightarrow\) exactly two vertices of odd degree</p></li>
+</ul>
+</div></div></p></article><article class="exercise exercise-like" id="exercise-128"><h6 class="heading">
 <span class="codenumber">3<span class="period">.</span></span><span class="space"> </span><span class="title">Graphs With an Eulerian Circuit.</span>
 </h6>
-<p id="p-839">Make a conjecture about what structural property guarantees that \(G\) has an Eulerian circuit.   We will call this <em class="emphasis">Property EC</em>. </p></article><article class="exercise exercise-like" id="exercise-129"><h6 class="heading">
+<p id="p-849">Make a conjecture about what structural property guarantees that \(G\) has an Eulerian circuit.   We will call this <em class="emphasis">Property EC</em>. <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-245" id="solution-245"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-245"><div class="solution solution-like"><p id="p-850">Property EC = every vertex has even degree</p></div></div></p></article><article class="exercise exercise-like" id="exercise-129"><h6 class="heading">
 <span class="codenumber">4<span class="period">.</span></span><span class="space"> </span><span class="title">Graphs With an Eulerian Trail.</span>
 </h6>
-<p id="p-840">Make a conjecture about what structural property guarantees that \(G\) has an Eulerian trail. We will call this <em class="emphasis">Property ET</em>. </p></article><article class="exercise exercise-like" id="exercise-130"><h6 class="heading">
+<p id="p-851">Make a conjecture about what structural property guarantees that \(G\) has an Eulerian trail. We will call this <em class="emphasis">Property ET</em>. <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-246" id="solution-246"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-246"><div class="solution solution-like"><p id="p-852">Property ET = exactly two vertices have odd degree</p></div></div></p></article><article class="exercise exercise-like" id="exercise-130"><h6 class="heading">
 <span class="codenumber">5<span class="period">.</span></span><span class="space"> </span><span class="title">Using EC condition to prove ET condition.</span>
 </h6>
-<p id="p-841">Assume that your <em class="emphasis">Property EC</em> guarantees that a graph has an Eulerian circuit. (We will prove it below). Use that fact to prove that <em class="emphasis">Property ET</em> guarantees that a graph has an Eulerian trail. In other words, prove that</p>
-<p id="p-842">[ Property EC \(\rightarrow\)  Eulerian circuit ] \(\rightarrow\) [ Property ET \(\rightarrow\)  Eulerian trail ].</p>
-<p id="p-843"><em class="emphasis">Hint:</em> What small change could you make to a graph \(G\) with the ET property so that it becomes a graph \(H\) with the EC property? </p></article><article class="exercise exercise-like" id="exercise-131"><h6 class="heading">
+<p id="p-853">Assume that your <em class="emphasis">Property EC</em> guarantees that a graph has an Eulerian circuit. (We will prove it below). Use that fact to prove that <em class="emphasis">Property ET</em> guarantees that a graph has an Eulerian trail. In other words, prove that</p>
+<p id="p-854">[ Property EC \(\rightarrow\)  Eulerian circuit ] \(\rightarrow\) [ Property ET \(\rightarrow\)  Eulerian trail ].</p>
+<p id="p-855"><em class="emphasis">Hint:</em> What small change could you make to a graph \(G\) with the ET property so that it becomes a graph \(H\) with the EC property? <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-247" id="solution-247"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-247"><div class="solution solution-like"><p id="p-856">Let \(G\) be a graph with exactly two vertices with odd degree. Add an edge \(e\) between these two vertices. Then \(G+e\) has an Eulerian circuit (by Property EC). Removing the edge \(e\) once more gives us an Eulerian trail in the original graph \(G\text{.}\)</p></div></div></p></article><article class="exercise exercise-like" id="exercise-131"><h6 class="heading">
 <span class="codenumber">6<span class="period">.</span></span><span class="space"> </span><span class="title">Eulerian Circuit Implies EC condition holds.</span>
 </h6>
-<p id="p-844">Prove that if \(G\) has an Eulerian circuit then \(G\) has Property EC. </p></article><article class="exercise exercise-like" id="exercise-132"><h6 class="heading">
+<p id="p-857">Prove that if \(G\) has an Eulerian circuit then \(G\) has Property EC. <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-248" id="solution-248"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-248"><div class="solution solution-like"><p id="p-858">As we travel along the Eulerian circuit, every entrance is paired with an exit. So all vertices have even degree.</p></div></div></p></article><article class="exercise exercise-like" id="exercise-132"><h6 class="heading">
 <span class="codenumber">7<span class="period">.</span></span><span class="space"> </span><span class="title">EC condition implies \(G\) has an Eulerian Circuit.</span>
 </h6>
-<p id="p-845">We need strong induction on \(m=|E|\) to give a rigorous proof that if   \(G\) has Property EC then \(G\) has an Eulerian circuit. For now, brainstorm about how you might prove this by strong induction. Write down your strategy. </p></article><article class="exercise exercise-like" id="exercise-133"><h6 class="heading">
+<p id="p-859">We need strong induction on \(m=|E|\) to give a rigorous proof that if   \(G\) has Property EC then \(G\) has an Eulerian circuit. For now, brainstorm about how you might prove this by strong induction. Write down your strategy. <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-249" id="solution-249"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-249"><div class="solution solution-like">
+<p id="p-860">Let \(G\) be a connected graph vertices where every degree is even.</p>
+<ul class="disc">
+<li id="li-408"><p id="p-861"><em class="emphasis">Base Case:</em> \(G\) is a cycle, so \(m=n\text{.}\) Clearly a cycle is an Eulerian circuit.</p></li>
+<li id="li-409"><p id="p-862"><em class="emphasis">Inductive Hypothesis:</em> Assume that a connected graph \(G\) where every degree is even and \(|E| &lt; m\) has an Eulerian cycle.</p></li>
+<li id="li-410"><p id="p-863"><em class="emphasis">Inductive Step:</em> Consider a graph \(G\) where every degree is even and \(|E|=m\text{.}\) Start at any vertex \(v\) and walk without repeating edges until you return to \(v\text{.}\) You cannot get stuck along the way since every vertex has even degree: if you enter a vertex then there must be an edge available to leave the vertex. Call this resulting circuit \(W\text{.}\) Now look at \(H=G-W\text{.}\) Every vertex of graph \(H\) has even degree, but it may have multiple components. Each component has fewer than \(m\) edges, so these components each have an Eulerian Circuit. We can splice these together along with the circuit \(W\) to create an Eulerian Circuit for \(G\text{.}\)</p></li>
+</ul>
+</div></div></p></article><article class="exercise exercise-like" id="exercise-133"><h6 class="heading">
 <span class="codenumber">8<span class="period">.</span></span><span class="space"> </span><span class="title">Guan's Postman Problem.</span>
 </h6>
-<p id="p-846">The Postman Problem  is an example of a <em class="emphasis">combinatorial optimization problem</em>:</p>
-<p id="p-847"><em class="emphasis">The Postman Problem</em>: Given a connected (and possibly weighted) graph, find the shortest closed walk that covers every edge at least once.</p>
-<p id="p-848">In other words, you want to repeat the fewest number of (weighted) edges in a circuit that contains all the edges.</p>
+<p id="p-864">The Postman Problem  is an example of a <em class="emphasis">combinatorial optimization problem</em>:</p>
+<p id="p-865"><em class="emphasis">The Postman Problem</em>: Given a connected (and possibly weighted) graph, find the shortest closed walk that covers every edge at least once.</p>
+<p id="p-866">In other words, you want to repeat the fewest number of (weighted) edges in a circuit that contains all the edges.</p>
 <ol class="lower-alpha">
-<li id="li-400"><p id="p-849">Find the shortest closed postman route for the following graphs. Indicate the edges that must be repeated. <div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="images/fig-img-eulerian1.svg" role="img" class="contained"></div> </p></li>
-<li id="li-401"><p id="p-850">Try to come up with a procedure for finding the shortest closed postman route of a graph. What are the "problem vertices?" How should we deal with them? </p></li>
-<li id="li-402"><p id="p-851">Try out your procedure on this graph which connects US states that share a border. How many "problem" vertices are there? How many edges do you need to add? <div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="images/ContiguousUSAGraph.png" class="contained"></div> </p></li>
+<li id="li-411"><p id="p-867">Find the shortest closed postman route for the following graphs. Indicate the edges that must be repeated. <div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="images/fig-img-eulerian1.svg" role="img" class="contained"></div> <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-250" id="solution-250"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-250"><div class="solution solution-like"><p id="p-868"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="images/fig-img-eulerian2.svg" role="img" class="contained"></div></p></div></div></p></li>
+<li id="li-412"><p id="p-869">Try to come up with a procedure for finding the shortest closed postman route of a graph. What are the "problem vertices?" How should we deal with them? <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-251" id="solution-251"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-251"><div class="solution solution-like"><ul id="p-870" class="disc">
+<li id="li-413"><p id="p-871">Find all of the vertices of odd degree. There must be an even number of them</p></li>
+<li id="li-414"><p id="p-872">Calculate the distances between each pair of odd degree vertices.</p></li>
+<li id="li-415"><p id="p-873">Find a perfect matching of these odd degree vertices that minimizes the total distance.</p></li>
+<li id="li-416"><p id="p-874">Double the edges in the graph that correspond to the paths connecting these pairs of odd degree vertices.</p></li>
+</ul></div></div></p></li>
+<li id="li-417"><p id="p-875">Try out your procedure on this graph which connects US states that share a border. How many "problem" vertices are there? How many edges do you need to add? <div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="images/ContiguousUSAGraph.png" class="contained"></div> <a data-knowl="" class="id-ref solution-knowl original" data-refid="hk-solution-252" id="solution-252"><span class="type">Solution.</span> </a><div class="hidden-content tex2jax_ignore" id="hk-solution-252"><div class="solution solution-like">
+<p id="p-876">The states with odd degrees are (from left to right): CA, NV, UT, ND, TX, MO, LA, IL, KY, OH, WV, GA, MD, NC, VT, NY, NJ, DE, NH, MA, CT, ME. Observe that ND is at least 3 steps away from all the other odd degree vertices. We can pair it up with UT at a cost of 3, and we cannot do any better. So we can double the edges (ND, MT), (MT, ID), (ID, UT) (or we can pick another path of length 3 between ND and UT).</p>
+<p id="p-877">We can pair the remaining odd states with an odd neighboring state as follows: (CA, NV) (UT,  ND) (MO, IL) (TX, LA) (VT, NY) (NJ, DE) (MA, CT) (NH, ME) (KY, OH) (WV, MD) (GA,  NC) We must double a total of 14 edges to solve the Postman Problem.</p>
+</div></div></p></li>
 </ol></article></section></section></div></main>
 </div>
 </body>
