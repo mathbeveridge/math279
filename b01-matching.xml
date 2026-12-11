@@ -1278,7 +1278,7 @@ Use this algorithm to find a perfect matching in  a bipartite graph <m>G</m> wit
 			</li>
 			<li>
 			<p>
- Repeat (a) - (d) until you are either stuck, or all vertices are matched!
+ Repeat the augmenting phase until you are either stuck, or all vertices are matched!
 			</p>
 			</li>
 		</ul>
